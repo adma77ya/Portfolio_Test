@@ -1,49 +1,27 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>SpongeBob SquarePants – Portfolio</title>
+  <meta charset="UTF-8" />
+  <title>Adithya Mallya – Portfolio</title>
+  <meta name="description" content="A curated selection of my best projects." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <!-- Normalize CSS -->
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;600&family=Oswald:wght@400;600;700&display=swap" rel="stylesheet">
 
-  <!-- Google Font -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
-
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css">
-
-  <!-- Mobile Support -->
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <style>
-    body { font-family: 'Poppins', sans-serif; color: #222; line-height: 1.6; }
-    header, footer { background: #fce04b; padding: 20px 0; }
-    .wrapper { width: 90%; max-width: 1100px; margin: auto; }
-    h1, h2, h3 { margin: 0 0 10px; }
-    header h1 { font-size: 2.3rem; font-weight: 700; }
-    nav ul { list-style: none; padding: 0; display: flex; gap: 20px; }
-    nav a { text-decoration: none; font-weight: 500; color: #000; }
-    #hero img { width: 100%; border-radius: 12px; margin: 20px 0; }
-    section { padding: 50px 0; }
-    .projects article { margin-bottom: 30px; }
-    .projects img { width: 100%; border-radius: 10px; }
-    footer p { text-align: center; font-size: 0.9rem; }
-    .social a { margin-right: 12px; font-size: 1.5rem; }
-    .skills-list li { margin-bottom: 6px; }
-  </style>
-
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
 </head>
-
 <body>
 
-<header>
+<header class="primary">
   <div class="wrapper">
-    <h1>SpongeBob SquarePants</h1>
-    <p>Professional Fry Cook → Aspiring Creative Professional</p>
+    <h1>PES2UG23CS028</h1>
+    <p class="tagline">Designer • Developer • Problem Solving</p>
+
     <nav>
       <ul>
-        <li><a href="#work">Work</a></li>
+        <li><a href="#projects">Projects</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -51,86 +29,92 @@
   </div>
 </header>
 
-<section id="hero">
+
+<!-- FEATURED PROJECT -->
+<section id="projects">
   <div class="wrapper">
-    <img src="https://upload.wikimedia.org/wikipedia/en/3/3b/SpongeBob_SquarePants_character.svg" alt="SpongeBob smiling">
+    <h2 class="section-title">Featured Project</h2>
+
+    <div class="featured">
+      <article>
+        <a href="project1.html"><img src="images/featured.jpg" alt="Featured Project"></a>
+      </article>
+      <article>
+        <h3>Galaxy</h3>
+        <p class="subtitle">Simulates galaxy</p>
+        <p>
+        </p>
+        <p><a href="project1.html" class="more">Read Case Study →</a></p>
+      </article>
+    </div>
+
+    <h2 class="section-title">More Projects</h2>
+
+    <div class="project-grid">
+
+      <article class="project-card">
+        <a href="project1.html"><img src="images/p1.jpg" alt="Project 1 Thumbnail"></a>
+        <h3>Project 1</h3>
+      </article>
+
+      <article class="project-card">
+        <a href="project2.html"><img src="images/p2.jpg" alt="Project 2 Thumbnail"></a>
+        <h3>Project 2</h3>
+      </article>
+
+      <article class="project-card">
+        <a href="project3.html"><img src="images/p3.jpg" alt="Project 3 Thumbnail"></a>
+        <h3>Project 3</h3>
+      </article>
+
+      <article class="project-card">
+        <a href="project4.html"><img src="images/p4.png.avif" alt="Project 4 Thumbnail"></a>
+        <h3>Project 4</h3>
+      </article>
+
+    </div>
   </div>
 </section>
 
-<section id="work">
-  <div class="wrapper">
-    <h2>Featured Project</h2>
-    <article>
-      <img src="https://static.wikia.nocookie.net/spongebob/images/9/94/Krabby_Patty_transparent.png" alt="Krabby Patty">
-      <h3>Krabby Patty Perfection</h3>
+
+<!-- ABOUT -->
+<section id="about" class="secondary">
+  <div class="wrapper grid-2">
+
+    <div class="photo-wrap">
+      <img src="images/profile.jpeg" alt="Profile" class="profile-photo">
+    </div>
+
+    <div>
+      <h2>About Me</h2>
       <p>
-        For 20+ years, SpongeBob prepared the finest Krabby Patties known across the Seven Seas.
-        Quality control, creative patties, and positive customer morale were his specialties.
+        Write a crisp summary about who you are, what you specialize in,
+        and what kind of work excites you.
       </p>
-      <p><strong>Role:</strong> Master Fry Cook</p>
-      <p><strong>Impact:</strong> Tripled lunchtime sales & boosted returning customers.</p>
-    </article>
 
-    <h2>Other Work</h2>
-    <section class="projects">
-      <article>
-        <img src="https://m.media-amazon.com/images/I/71iPkIUyqsL._AC_SL1500_.jpg" alt="SpongeBob jellyfishing">
-        <h3>Jellyfish Research</h3>
-        <p><strong>Field Scientist</strong><br>Identified 32 new jellyfish migration patterns.</p>
-      </article>
-
-      <article>
-        <img src="https://m.media-amazon.com/images/I/81k9lA5cHJL.jpg" alt="SpongeBob bubble art">
-        <h3>Bubble Sculpting</h3>
-        <p><strong>Bubble Artist</strong><br>Created living, floating bubble mascots.</p>
-      </article>
-
-      <article>
-        <img src="https://m.media-amazon.com/images/I/71QkqoO6dOL._AC_SL1500_.jpg" alt="SpongeBob cleaning">
-        <h3>Krusty Krab Maintenance</h3>
-        <p><strong>Operations Associate</strong><br>Cleaning, supply restocking, and customer smiles.</p>
-      </article>
-    </section>
+      <h3>Skills</h3>
+      <ul class="skills-list">
+        <li>Design Thinking</li>
+        <li>Front-End Dev</li>
+        <li>Problem Solving</li>
+      </ul>
+    </div>
   </div>
 </section>
 
-<section id="about" style="background:#edf6ff">
-  <div class="wrapper">
-    <h2>About SpongeBob</h2>
-    <p>
-      SpongeBob SquarePants is a cheerful, optimistic sea sponge with a passion
-      for teamwork and creativity. After an unexpected layoff from the Krusty Krab,
-      he's seeking new opportunities to apply his skills, enthusiasm, and unmatched work ethic.
-    </p>
 
-    <h3>Skills</h3>
-    <ul class="skills-list">
-      <li>🍔 Expert Fry Cook</li>
-      <li>🫧 Bubble Engineering & Sculpting</li>
-      <li>🤝 Customer Happiness & Team Spirit</li>
-      <li>🔧 Facility Cleaning & Organization</li>
-      <li>🔬 Jellyfish Handling & Documentation</li>
-      <li>🎨 Creative Design (with bubbles!)</li>
-    </ul>
-  </div>
-</section>
-
+<!-- CONTACT -->
 <section id="contact">
   <div class="wrapper">
-    <h2>Hire SpongeBob</h2>
-    <p>SpongeBob is actively looking for fun, creative, high-energy roles!</p>
-    <p><i class="fa fa-envelope"></i> spongebob@bikinibottom.com</p>
-    <p class="social">
-      <a href="#"><i class="fab fa-facebook"></i></a>
-      <a href="#"><i class="fab fa-linkedin"></i></a>
-      <a href="#"><i class="fab fa-twitter"></i></a>
-    </p>
+    <h2>Contact</h2>
+    <p><b>Email:</b> test_test@gmial.com</p>
   </div>
 </section>
 
-<footer>
+
+<footer class="primary footer">
   <div class="wrapper">
-    <p>&copy; 2026 SpongeBob SquarePants – All rights absorbed!</p>
+    <p>&copy; 2026 Adithya Mallya — All Rights Reserved</p>
   </div>
 </footer>
 

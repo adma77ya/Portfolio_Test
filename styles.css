@@ -1,299 +1,199 @@
-
-/********************* NOTES ************************
-The basic resets below allow you to create your own styling
-without having to fight some of the most annoying built in 
-agent user styles.
-****************************************************/
-
-/************* Basic Resets ***************/
-
-h1, h2, h3, h4, p, ul, ol, blockquote {
-	margin: 0;
-	padding: 0;
+/* =======================
+   GLOBAL + RESET
+======================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-nav ul, nav ol {
-	list-style-type: none;
+html {
+  scroll-behavior: smooth;
 }
-
-/******** Additional resets *********/
-a { text-decoration:none; }
-
-img {
-	display: block;
-	max-width:100%; 
-	height: auto;
-}
-
-* { box-sizing: border-box; }
-
-/************ End CSS Reset  *************/
-
-
-/********************* NOTES ************************
-Below are the only colors I have used. Choose four new
-colors and do a find and replace to replace the hex codes.
-****************************************************/
-
-
-/*********** Colors ***********
-
-primary = #b5b5b5;
-secondary = #efefef;
-accent = #4574b5
-text default = #333333;
-
-
-********************************/
-
-
-/************* Basic Page Rules ************/
-
-
-/********************* NOTES ************************
-I set the background of the page to dark and the main
-font to Georgia for most of the type. The header font
-is set to Arial. You could get two fonts that work well
-together and replace these choices. You may have to adjust
-sizing and spacing as well.
-****************************************************/
-
 
 body {
-	font-family:Georgia;
-	color:#333;
-	background:#333;
+  font-family: 'Raleway', sans-serif;
+  background: #fafafa;
+  color: #222;
+  line-height: 1.6;
 }
 
-/************* typography ************/
-
-h1, h2, h3, h4, nav { 
-	font-family:Arial;
-	font-weight:bold; 
+/* Wrapper for clean max width */
+.wrapper {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px 0;
 }
 
-h1 {
-	font-size:250%;
-	margin-bottom:1em;
+/* =======================
+   COLOR PALETTE
+======================= */
+:root {
+  --primary: #b3d4c7;
+  --secondary: #f4eec7;
+  --accent: #4062BB;
+  --dark: #222;
+  --light: #fff;
 }
 
-h2 {
-	font-size:170%;
-	margin-bottom:1em;
+/* =======================
+   TYPOGRAPHY
+======================= */
+h1, h2, h3, h4 {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 600;
+  margin-bottom: 10px;
 }
 
-h3 { 
-	font-size:135%;
-	margin-bottom:1em;
+p, li {
+  font-size: 1rem;
 }
 
-h4 { 
-	font-size:115%;
-	margin-bottom:.5em;
-}
-	
-
-p {
-	line-height:1.5em;
-	margin-bottom:1em;
+.section-title {
+  margin-top: 20px;
+  margin-bottom: 15px;
+  font-size: 1.8rem;
 }
 
-a { color: #4574b5; }
-
-.social { font-size:175%; }
-
-.centered { text-align:center; }
-
-/****************** Grid ******************/
-
-.primary { background:#b5b5b5; }
-.secondary { background:#efefef; }
-
-
-/****************** Header and Main Navigation ****************/
-
-header {
-	padding: 20px;
+/* =======================
+   HEADER + NAVIGATION
+======================= */
+header.primary {
+  background: var(--primary);
+  padding: 30px 0;
+  text-align: center;
 }
 
-header .wrapper {
-	display: flex;
-	flex-direction: column-reverse;
-	flex-wrap: wrap;
+header h1 {
+  font-size: 2.5rem;
+  line-height: 1.2;
 }
 
-.logo-container {
-	display: flex;
-	flex-direction: row-reverse;
-	justify-content: flex-end;
+.tagline {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  color: #333;
 }
 
-#logo {
-	margin-right:20px;
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 10px;
 }
 
-
-#mainnav {
-	margin-bottom: 20px;
+nav a {
+  text-decoration: none;
+  font-weight: bold;
+  color: var(--dark);
 }
 
-#mainnav ul {
-	display: flex;
-	justify-content: center;
+nav a:hover {
+  color: var(--accent);
 }
 
-#mainnav ul li a {
-	display:block;
-	color: #4574b5;
-	border-left: 2px solid #4574b5;
-	padding:0 20px;
-	font-size:20px;
+/* =======================
+   PROJECT SECTIONS
+======================= */
+#projects {
+  padding: 40px 0;
 }
 
-/********************* NOTES ************************
-Removes the border on the first link...
-****************************************************/
-
-#mainnav ul li:first-of-type a {
-	border:none;
+/* Featured section */
+.featured {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: 1fr 1fr;
+  margin-bottom: 40px;
 }
 
-
-/***************** Section Specific Rules *****************/
-
-#work {
-	background:#fff;
-	padding: 20px;
+/* ALL thumbnails normalized */
+.featured img,
+.project-grid img {
+  width: 100%;
+  max-width: 420px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto;
 }
 
-#work img, .additional-projects img {
-	width: 100%;
-	margin-bottom: 10px;
+/* Project grid */
+.project-grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
 }
 
-.featured, .projects, #page-template #work section {
-	margin-bottom: 40px;
+.project-card {
+  text-align: center;
 }
 
-#about-contact, .additional-projects {
-	padding: 20px;
+.project-card h3 {
+  margin-top: 8px;
+  font-size: 1.1rem;
 }
 
-#about-contact img {
-	margin-bottom: 10px;
+/* =======================
+   ABOUT SECTION
+======================= */
+.secondary {
+  background: var(--secondary);
+  padding: 45px 0;
 }
 
-/********************* NOTES ************************
-I added all this margin to the bottom of the footer so
-that when you click the link for "about" or "contact" in
-the main nav, there is room for them to go all the way to
-the top of the page.
-****************************************************/
-
-footer {
-	padding: 20px;
-	margin-bottom:600px;
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
 }
 
-@media only screen and (min-width: 650px) {
-	#work {
-		padding: 20px 10px;
-	}
-	
-	#work article, h2 {
-		padding: 0 10px;
-	}
-	
-	.projects, #page-template #work section  {
-		display: flex;
-		flex-wrap: wrap;
-	}
-	
-	.projects article, #page-template #work section article {
-		width: 50%;
-	}
-	
-	.additional-projects .wrapper{
-		display: flex;
-		flex-wrap: wrap;
-	}
-	
-	.additional-projects h2 {
-		flex-basis: 100%;
-	}
-	
-	.additional-projects article {
-		width: 50%;
-		padding: 0 10px;
-	}
-	
-	#about-contact {
-		padding: 0;
-	}
-	
-	#about-contact .wrapper {
-		display: flex;
-		flex-wrap: wrap;
-		align-items: flex-start;
-		padding: 20px 10px;
-	}
-	
-	#about-contact .profile-photo {
-		flex: 1;
-		padding: 0 10px;
-		width: 100%;
-	}
-	
-	#about-contact article {
-		padding: 0 10px;
-	}
-	
-	#about-contact article:first-of-type {
-		flex: 2;
-	}
-	
-	#about-contact article:last-of-type {
-		flex-basis: 100%;
-	}
-	
+/* Profile image same size always */
+.profile-photo,
+.photo-wrap img {
+  width: 100%;
+  max-width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto;
 }
 
-@media only screen and (min-width: 768px) {
-	
-	.featured {
-		display: flex;
-	}
-	
-	.featured article {
-		flex: 1;
-	}
-	
-	.additional-projects article {
-		width: 25%;
-	}
-	
-	#about-contact .wrapper {
-		flex-wrap: nowrap;
-	}
-	
-	#about-contact article:last-of-type {
-		flex: 2;
-		flex-basis: 0;
-	}
+.skills-list li {
+  margin-bottom: 4px;
 }
 
-@media only screen and (min-width: 1040px) {
-	.wrapper {
-		width: 1020px;
-		margin: auto;
-	}
-	
-	header .wrapper {
-		padding: 0 10px;
-	}
-	
-	/*Change the width here to 33% if you want three articles in a row*/
-	.projects article {
-		width: 25%;
-	}
+/* =======================
+   CONTACT
+======================= */
+#contact {
+  padding: 40px 0;
+}
+
+/* =======================
+   FOOTER
+======================= */
+footer.footer {
+  background: var(--primary);
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 20px;
+}
+
+/* =======================
+   RESPONSIVE TWEAKS
+======================= */
+@media (max-width: 780px) {
+  .featured {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-2 {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
 }
